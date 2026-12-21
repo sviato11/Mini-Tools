@@ -82,11 +82,9 @@ a {
 
 
 .btn {
-  padding: 12px 24px;
   font-size: 16px;
   font-weight: bold;
   color: #fff;
-  background-color: crimson;
   border: none;
   border-radius: 25px;
   cursor: pointer;
@@ -99,5 +97,19 @@ a {
 
 .btn:active {
   transform: scale(0.96);
+}
+
+.click {
+  padding: 36px 24px;
+  font-size: 20px;
+  background-color: crimson;
+  border-radius: 8px;
+}
+
+.reset {
+  margin-top: 3rem;
+  padding: 8px 16px;
+  font-weight: normal;
+  background-color: #333;
 }
 
