@@ -1,4 +1,5 @@
 const clickBtn = document.querySelector('.click');
+const resetBtn = document.querySelector('.reset');
 const countDisplay = document.querySelector('#count');
 let clicks = Number(localStorage.getItem('clicks')) || 0;
 
@@ -10,5 +11,11 @@ clickBtn.addEventListener('click', () => {
 
   localStorage.setItem('clicks', clicks);
   return;
+})
+
+resetBtn.addEventListener('click', () => {
+  clicks = 0;
+  localStorage.setItem('clicks', clicks);
+  countDisplay.textContent = clicks;
 })
 
