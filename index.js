@@ -3,19 +3,25 @@ const resetBtn = document.querySelector('.reset');
 const countDisplay = document.querySelector('#count');
 let clicks = Number(localStorage.getItem('clicks')) || 0;
 
-countDisplay.textContent = clicks;
+
+const renderCounter = value => {
+  countDisplay.textContent = value;
+}
+
+const saveClicks = value => {
+  localStorage.setItem('clicks', value);
+}
+
+renderCounter(clicks);
 
 clickBtn.addEventListener('click', () => {
   clicks++;
-  countDisplay.textContent = clicks;
-
-  localStorage.setItem('clicks', clicks);
-  return;
+  renderCounter(clicks);
+  saveClicks(clicks);
 })
 
 resetBtn.addEventListener('click', () => {
   clicks = 0;
-  localStorage.setItem('clicks', clicks);
-  countDisplay.textContent = clicks;
+  renderCounter(clicks);
+  saveClicks(clicks);
 })
-
