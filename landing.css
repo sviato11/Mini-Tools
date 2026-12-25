@@ -1,0 +1,19 @@
+.container {
+  margin: 0 auto;
+}
+
+.landing {
+  max-width: 800px;
+  margin: auto;
+  padding: 5px;
+  border: 1px solid rgb(16, 20, 28);
+  border-radius: 15px;
+}
+
+.greeting {
+  text-align: left;
+  font-weight: 200;
+  font-family: Bradley Hand, cursive;
+
+}
+

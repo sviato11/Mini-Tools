@@ -1,0 +1,77 @@
+.card {
+  text-align: center;
+  margin: auto;
+  width: 360px;
+  max-width: 100%;
+  border-radius: 25px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  padding: 40px 32px;
+  background-color: #fff;
+}
+
+
+.container {
+  margin: auto;
+}
+
+.counter {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.menu {
+  display: grid;
+  justify-content: center;
+  gap: 12px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0 0 8px 0;
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin: 0;
+  color: #6b7280;
+}
+
+
+.click {
+  padding: 36px 24px;
+  font-size: 20px;
+  background-color: crimson;
+  border-radius: 8px;
+}
+
+.reset {
+  margin-top: 4rem;
+  padding: 8px 16px;
+  font-weight: normal;
+  background-color: #333;
+}
+
+.btn {
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+  user-select: none;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
